@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilos/questionario.css">
+    <title>Questionário HTML & CSS</title>
+</head>
+
+<body>
+    <header>
+        <h1>Questionário sobre HTML & CSS</h1>
+    </header>
+
+    <main>
+        <form>
+            <div class="pergunta">
+                <label for="q1">1. Qual tag HTML é utilizada para criar um link para outra
+                    página
+                    ou site?</label>
+                <input type="text" id="q1" name="q1" required>
+            </div>
+
+            <div class="pergunta">
+                <label for="q2">2. Explique qual é a diferença entre as tags div e section e
+                    quando cada uma pode ser utilizada.</label>
+                <textarea id="q2" name="q2" rows="5" required></textarea>
+            </div>
+
+            <div class="pergunta">
+                <label for="q3">3. Qual propriedade CSS é utilizada para alterar o tamanho da
+                    fonte?</label>
+                <select name="q3" id="q3" required>
+                    <option value="" selected disabled>Escolha uma...</option>
+                    <option value="font-family">font-family</option>
+                    <option value="font-size">font-size</option>
+                    <option value="text-color">text-color</option>
+                    <option value="text-style">text-style</option>
+                </select>
+            </div>
+
+            <div class="pergunta">
+                <label for="q4">4. Quantos pixels de espaçamento interno existem no total nesta
+                    declaração CSS?</label>
+                <div class="codigo-pergunta">
+                    padding: 5px 10px 15px 20px;
+                </div>
+                <input type="number" id="q4" name="q4" required>
+            </div>
+
+            <button type="submit">Enviar Questionário</button>
+        </form>
+    </main>
+
+    <footer>
+        <p>©2026 | Questionário HTML & CSS | Julia Amaral Soares</p>
+    </footer>
+
+</body>
+
+</html>

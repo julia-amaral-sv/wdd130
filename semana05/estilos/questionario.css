@@ -1,0 +1,83 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    margin: 0 auto;
+    width: 750px;
+}
+
+h1 {
+    margin: 2rem;
+    color: rgb(71, 47, 14);
+    text-align: center;
+}
+
+body {
+    background-color: antiquewhite;
+    display: flex;
+    flex-direction: column;
+}
+
+form {
+    margin: 0 auto;
+    width: 750px;
+    padding: 2rem;
+    text-align: left;
+    background-color: #c2b5ab;
+    font-family: Roboto, Arial, sans-serif;
+    border-radius: 15px;
+    gap: 10px;
+    display: grid;
+    color: rgb(71, 47, 14);
+}
+
+button {
+    margin-top: 1rem;
+    color: #fff;
+    background-color: rgb(124, 1, 196);
+    padding: 0.5rem;
+    border-radius: 1rem;
+    font-size: medium;
+}
+
+footer {
+    width: 750px;
+    margin: 1rem auto 0;
+    text-align: center;
+    font-size: 0.8em;
+    color: #777;
+    border-top: 1px solid #ccc;
+}
+
+.codigo-pergunta {
+    background-color: rgb(71, 47, 14);
+    color: white;
+    font-weight: bold;
+    padding: 8px 12px;
+    border-radius: 4px;
+    display: table;
+    margin: 0 auto 8px;
+}
+
+.pergunta {
+    padding: 1rem;
+}
+
+.pergunta label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.pergunta input,
+.pergunta textarea,
+.pergunta select {
+    display: block;
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
