@@ -194,18 +194,6 @@ footer {
     margin: 0;
 }
 
-.contato h1 {
-    font-family: var(--fonte-body);
-    font-weight: 100;
-    color: var(--cor-primaria);
-    top: 20px;
-    padding: 10px 10px 0px;
-    text-align: center;
-    opacity: 0.9;
-    background-color: #fff;
-    margin-bottom: 0;
-}
-
 .mapa-formulario fieldset {
     padding: 10px;
 }
