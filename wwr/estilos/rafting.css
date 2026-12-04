@@ -194,7 +194,7 @@ footer {
     margin: 0;
 }
 
-.contato h2 {
+.contato h1 {
     font-family: var(--fonte-body);
     font-weight: 100;
     color: var(--cor-primaria);
