@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Entre em Contato | Rafting Adventure</title>
+    <meta name="description"
+      content="Rafting Adventure - Entre em contato conosco e marque sua próxima aventura">
+    <meta name="author" content="Julia Amaral Soares">
+    <link rel="stylesheet" href="estilos/rafting.css">
+
+</head>
+
+<body>
+    <header class="grid">
+        <img src="imagens/rafting-adventure-logo.jpg" alt="Rafting Adventure">
+        <nav class="navegacao">
+            <ul>
+                <li><a href="index.html">Página Inicial</a></li>
+                <li><a href="sobre.html">Sobre Nós</a></li>
+                <li><a href="passeios.html">Passeios</a></li>
+                <li><a href="contato.html">Fale Conosco</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <div class="contato">
+                <h2>Rafting Adventure</h2>
+                <p>Ponte Pencil 26 - PR-340 - Cachoeira de Cima, Antonina - PR, 83370-000</p>
+                <p>+55 (41) 99999-9999</p>
+                <p>contato@raftingadventure.com</p>
+            </div>
+
+            <div class="mapa-formulario">
+                <iframe
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3608.8190601647575!2d-48.748455899999996!3d-25.2430186!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94dc9ddaf24ff5d3%3A0x956928a16b517de4!2sIcat%C3%BA%20Rafting!5e0!3m2!1spt-BR!2sbr!4v1796267148967!5m2!1spt-BR!2sbr"
+                  allowfullscreen="" loading="lazy"
+                  referrerpolicy="strict-origin-when-cross-origin"></iframe>
+
+                <form>
+                    <fieldset class="informacao-contato">
+                        <legend>Informações de Contato</legend>
+
+                        <label for="nome">Nome</label>
+                        <input type="text" id="nome" name="nome" placeholder="Digite aqui" required>
+
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" name="email" placeholder="Digite aqui"
+                          required>
+                    </fieldset>
+
+                    <fieldset class="proposito-mensagem">
+                        <legend>Propósito da Mensagem</legend>
+
+                        <div class="opcao1">
+                            <input type="radio" id="consulta" name="proposito" value="consulta"
+                              required>
+                            <label for="consulta">Consulta Geral</label>
+                        </div>
+
+                        <div class="opcao2">
+                            <input type="radio" id="perguntareserva" name="proposito"
+                              value="perguntareserva">
+                            <label for="perguntareserva">Pergunta sobre Reserva</label>
+                        </div>
+
+                        <div class="opcao3">
+                            <input type="radio" id="sugestaosite" name="proposito"
+                              value="sugestaosite">
+                            <label for="sugestaosite">Sugestão de Site</label>
+                        </div>
+                    </fieldset>
+
+                    <label for="mensagem">Mensagem</label>
+                    <textarea name="mensagem" id="mensagem" placeholder="Digite aqui"
+                      required></textarea>
+
+                    <div class="newsletter">
+                        <label for="inscricaonewsletter">Quero receber a newsletter
+                            mensal</label>
+                        <input type="checkbox" id="inscricaonewsletter" name="inscricaonewsletter">
+                    </div>
+
+                    <button type="submit">Entrar em Contato!</button>
+
+                </form>
+            </div>
+        </section>
+
+        <section class="equipe">
+            <h2>Conheça Nossa Equipe</h2>
+
+            <div class="integrantes">
+                <figure>
+                    <img src="imagens/felipe-equipe.jpg"
+                      alt="Felipe Fernandes, instrutor chefe da Rafting Adventure">
+                    <figcaption>
+                        <h3>Felipe Fernandes</h3>
+                        <h4>Instrutor Chefe</h4>
+                        <p>Apaixonado por esportes radicais e aventuras na natureza, Felipe
+                            lidera nossas expedições com
+                            experiência, segurança e entusiasmo. Seu objetivo é proporcionar
+                            momentos
+                            emocionantes e
+                            inesquecíveis aos nossos visitantes.</p>
+                    </figcaption>
+                </figure>
+
+                <figure>
+                    <img src="imagens/mariana-equipe.jpg"
+                      alt="Mariana Costa, guia de rafting da Rafting Adventure">
+                    <figcaption>
+                        <h3>Mariana Costa</h3>
+                        <h4>Guia de Rafting</h4>
+                        <p>Com experiência em atividades ao ar livre e aventuras na natureza,
+                            Mariana acompanha os
+                            participantes durante as descidas pelo rio, garantindo orientação,
+                            segurança
+                            e diversão em cada
+                            percurso.</p>
+                    </figcaption>
+                </figure>
+
+                <figure>
+                    <img src="imagens/gabriel-equipe.jpg"
+                      alt="Gabriel Oliveira, coordenador de operações da Rafting Adventure">
+                    <figcaption>
+                        <h3>Gabriel Oliveira</h3>
+                        <h4>Coordenador de Operações</h4>
+                        <p>Responsável pela organização das atividades e pelo planejamento das
+                            expedições, Gabriel cuida de cada
+                            detalhe para que as aventuras aconteçam com segurança, qualidade e
+                            tranquilidade.</p>
+                    </figcaption>
+                </figure>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="rodape">
+        <p>©2026 Rafting Adventure - Julia Amaral Soares</p>
+        <nav class="redes-sociais">
+            <a href="https://facebook.com">
+                <img src="imagens/facebook-square.svg" alt="Ícone do Facebook">
+            </a>
+            <a href="https://linkedin.com">
+                <img src="imagens/linkedin-square.svg" alt="Ícone do Linkedin">
+            </a>
+            <a href="https://instagram.com">
+                <img src="imagens/instagram-square.svg" alt="Ícone do Instagram">
+            </a>
+        </nav>
+    </footer>
+</body>
+
+</html>
