@@ -190,6 +190,54 @@ footer {
     align-self: center;
 }
 
+.galeria-equipamentos {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    padding: 1rem;
+}
+
+.galeria-equipamentos img {
+    width: 250px;
+    height: 180px;
+    object-fit: cover;
+    flex-shrink: 0;
+    border-radius: 10px;
+}
+
+.equipamentos {
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 35rem;
+    margin: 2rem auto;
+    padding: 1rem;
+    background-color: var(--cor-destaque2);
+    border-radius: 10px;
+}
+
+.equipamentos p {
+    text-align: justify;
+    margin: 0 0 1.5rem;
+    padding: 0;
+}
+
+.equipamentos h3 {
+    font-size: medium;
+    margin-bottom: 0.5rem;
+}
+
+.equipamentos ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.equipamentos li {
+    margin-bottom: 5px;
+}
+
 /*Seletores de Classes - Página Contato*/
 
 .contato {
