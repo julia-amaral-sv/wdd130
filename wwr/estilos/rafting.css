@@ -376,7 +376,6 @@ footer {
 }
 
 .hero1 p {
-    padding: 0.2rem 1.5rem;
     text-align: center;
     color: var(--cor-destaque3);
     background-color: var(--cor-destaque2);
