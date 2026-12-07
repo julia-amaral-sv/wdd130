@@ -3,8 +3,9 @@
     --cor-secundaria: #0075AA;
     --cor-destaque1: #32612D;
     --cor-destaque3: #193116;
-    --cor-destaque2: #dfd69b;
+    --cor-destaque2: antiquewhite;
     --cor-da-borda: #c9c9c9;
+    --cor-branca: #fff;
     --fonte-titulo: 'Times New Roman', Times, serif;
     --fonte-body: Arial, Helvetica, sans-serif;
 }
@@ -80,7 +81,7 @@ footer {
     box-shadow: 0 0 30px gray;
 }*/
 
-/*Seletores de Classes*/
+/*Seletores de Classes - Página Sobre*/
 .hero {
     position: relative;
 }
@@ -132,6 +133,14 @@ footer {
     grid-template-columns: 1fr 1fr 1fr;
     grid-template-rows: 1fr;
     place-items: center;
+}
+
+.historia p {
+    background-color: antiquewhite;
+    margin: 0.5rem;
+    padding: 1rem;
+    border-radius: 8px;
+    align-self: stretch;
 }
 
 .historia img {
@@ -203,7 +212,7 @@ footer {
     padding: 10px 10px 0px;
     text-align: center;
     opacity: 0.9;
-    background-color: #fff;
+    background-color: var(--cor-branca);
     margin-bottom: 0;
 }
 
@@ -237,7 +246,7 @@ footer {
 
 .mapa-formulario button {
     background-color: var(--cor-secundaria);
-    color: #fff;
+    color: var(--cor-branca);
     font-weight: bold;
     padding: 5px;
     font-size: medium;
@@ -323,8 +332,269 @@ footer {
 }
 
 .integrantes figure {
-    background-color: antiquewhite;
+    background-color: var(--cor-destaque2);
     margin: 0.5rem;
     padding: 1rem;
     border-radius: 8px;
+}
+
+/*Seletores de Classes - Página Inicial*/
+
+.hero1 {
+    position: relative;
+}
+
+.hero1 img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.hero1 article {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.hero1 article a {
+    text-decoration: none;
+    color: var(--cor-destaque2);
+    background-color: var(--cor-destaque3);
+    padding: 10px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.hero1 article a:hover {
+    background-color: var(--cor-destaque2);
+    color: var(--cor-destaque3);
+}
+
+.hero1 p {
+    padding: 0.2rem 1.5rem;
+    text-align: center;
+    color: var(--cor-destaque3);
+    background-color: var(--cor-destaque2);
+    padding: 10px 0;
+    margin: 10px 0 20px 0;
+    font-weight: bold;
+    opacity: 0.9;
+}
+
+.formulario {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0;
+}
+
+.formulario h2 {
+    color: var(--cor-destaque2);
+    margin-bottom: 0.5rem;
+    background-color: var(--cor-destaque3);
+    padding: 8px;
+    width: 320px;
+}
+
+.formulario form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 320px;
+}
+
+.formulario input {
+    width: 100%;
+    padding: 6px;
+}
+
+.formulario button {
+    padding: 8px;
+    background-color: var(--cor-destaque3);
+    color: var(--cor-destaque2);
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+}
+
+.formulario button:hover {
+    background-color: var(--cor-destaque2);
+    color: var(--cor-destaque3);
+}
+
+.promocao {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    margin-top: 1rem;
+}
+
+.promocao img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.promocao h3 {
+    color: var(--cor-destaque3);
+}
+
+.promocao a {
+    text-decoration: none;
+    color: var(--cor-destaque2);
+    background-color: var(--cor-destaque3);
+    padding: 10px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.promocao a:hover {
+    background-color: var(--cor-secundaria);
+    color: var(--cor-destaque2);
+}
+
+.promo1,
+.promo2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 2rem;
+    padding: 2rem;
+    background-color: var(--cor-destaque2);
+}
+
+.promo2 img {
+    grid-column: 2;
+    grid-row: 1;
+}
+
+.promo2 figcaption {
+    grid-column: 1;
+    grid-row: 1;
+}
+
+.cor-fundo {
+    background-color: var(--cor-secundaria);
+}
+
+/*Seletores de Classes - Página Passeios*/
+
+.passeios-principais {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin: 0;
+}
+
+.passeios-principais h2 {
+    margin: 1rem;
+    color: var(--cor-primaria);
+}
+
+.passeios-principais h3 {
+    display: inline-block;
+    padding: 5px;
+    border-radius: 10px;
+    font-size: small;
+}
+
+.passeios-principais p {
+    text-align: center;
+}
+
+.passeio1 h3 {
+    color: #04951F;
+    background-color: rgba(4, 149, 31, 0.5);
+}
+
+.passeio2 h3 {
+    color: #0F74FF;
+    background-color: rgba(15, 116, 255, 0.5);
+}
+
+.passeio3 h3 {
+    color: #FB5D12;
+    background-color: rgba(251, 93, 18, 0.5);
+}
+
+.passeios-principais img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.passeios-principais figure {
+    background-color: var(--cor-destaque2);
+    padding: 1rem;
+    border-radius: 10px;
+}
+
+.passeios-principais ul {
+    list-style: none;
+}
+
+.tabela-passeios {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 2rem auto;
+    overflow-x: auto;
+}
+
+.tabela-passeios th,
+.tabela-passeios td {
+    padding: 12px;
+    border: 1px solid var(--cor-da-borda);
+    text-align: center;
+}
+
+.tabela-passeios th {
+    background-color: var(--cor-destaque1);
+    color: var(--cor-branca);
+}
+
+.tabela-passeios tbody tr:nth-child(odd) {
+    background-color: var(--cor-destaque2);
+}
+
+.fale-conosco {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 35rem;
+    margin: 2rem auto;
+    padding: 1rem;
+    background-color: var(--cor-destaque2);
+    border-radius: 10px;
+}
+
+.fale-conosco p {
+    text-align: center;
+    margin: 0;
+}
+
+.fale-conosco h2 {
+    margin: 1rem;
+}
+
+.fale-conosco a {
+    display: inline-block;
+    margin-top: 1rem;
+    border-radius: 5px;
+    text-decoration: none;
+    color: var(--cor-destaque2);
+    background-color: var(--cor-secundaria);
+    padding: 10px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.fale-conosco a:hover {
+    background-color: var(--cor-destaque3);
+    color: var(--cor-destaque2);
 }
