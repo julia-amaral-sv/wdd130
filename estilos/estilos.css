@@ -143,3 +143,122 @@ aside {
     display: grid;
     align-items: center;
 }
+
+/* Adaptação para tablets */
+@media screen and (max-width: 768px) {
+
+    .grid,
+    header,
+    footer {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    nav a {
+        font-size: 1rem;
+        padding: 0.5rem;
+    }
+
+    main {
+        max-width: 100%;
+        margin: 1rem;
+    }
+
+    main img {
+        width: 130px;
+        margin-left: 1rem;
+    }
+
+    aside {
+        width: 100%;
+        max-width: 320px;
+        margin: 1rem auto;
+    }
+
+    aside h2 {
+        left: 50%;
+        transform: translateX(-50%);
+        width: 100%;
+    }
+
+    aside img {
+        display: block;
+        margin: 1rem auto;
+        max-width: 100%;
+    }
+}
+
+/* Adaptação para celulares */
+@media screen and (max-width: 480px) {
+
+    nav {
+        flex-direction: column;
+        gap: 5px;
+        padding: 0.5rem;
+    }
+
+    nav a {
+        font-size: 1rem;
+        padding: 0.4rem;
+    }
+
+    h1 {
+        font-size: 1.5rem;
+        margin: 1rem;
+    }
+
+    main {
+        width: auto;
+        margin: 0.5rem;
+    }
+
+    main img {
+        float: none;
+        display: block;
+        width: 70%;
+        max-width: 200px;
+        margin: 1rem auto;
+    }
+
+    main p {
+        margin: 1rem 0.5rem;
+        text-align: left;
+    }
+
+    aside {
+        width: calc(100% - 2rem);
+        margin: 1rem auto;
+    }
+
+    aside h2 {
+        top: 90px;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    aside img {
+        width: 200px;
+        max-width: 100%;
+        margin: 1rem auto;
+    }
+
+    .caixa {
+        margin: 1rem 0.5rem;
+        padding: 0.8rem;
+    }
+
+    .indentacao {
+        padding-left: 1rem;
+    }
+
+    footer {
+        width: 100%;
+        padding: 1rem 0.5rem;
+        font-size: 0.9rem;
+    }
+}
